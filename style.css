@@ -1,0 +1,337 @@
+/* Base */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.125rem;   /* 18px */
+    line-height: 1.6;
+    color: #1a1a1a;
+    background-color:#f7f9fc;
+}
+
+/* Cabeçalho e rodapé */
+header,
+footer {
+    background-color: #0b2e59;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* Conteúdo principal */
+main {
+    max-width: 800px;
+    margin:0 auto;
+    padding: 2rem 1rem;
+}
+
+
+/* Links e foco (navegação por teclado) */
+a {
+    color: #0b4fa8;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #f2a900;
+    outline-offset: 2px;
+}
+
+/* Link "pular para o conteúdo" (aparece só ao usar o teclado) */
+.pular {
+    position: absolute;
+    left: -999px;
+}
+
+.pular:focus {
+    left: 1rem;
+    top: 1rem;
+    background: #ffffff;
+    color: #0b2e59;
+    padding: 0.5rem 1rem;
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    margin: 1rem 0 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 0.5rem;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #ffffff;
+    color: #0b2e59;
+}
+
+.cartoes {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+}
+
+.cartoes a {
+    display: block;
+    padding: 1rem;
+    background: #ffffff;
+    border: 2px solid #0b2e59;
+    border-radius: 0.5rem;
+    color: #0b2e59;
+    text-decoration: none;
+}
+
+.cartoes a:hover {
+    background: #eaf0f8;
+}
+
+.cartoes span {
+    display: block;
+    color: #1a1a1a;
+}
+
+.botao {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: #0b2e59;
+    color: #ffffff;
+    border-radius: 0.5rem;
+    text-decoration: none;
+}
+
+main section.card {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-left: 6px solid #0b2e59;
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #0b2e59;
+}
+
+.card.alerta {
+    background: #fff4e5;
+    border-left-color: #b45309;
+}
+
+.card.protecao {
+    background: #e8f5ec;
+    border-left-color: #1b6e3c;
+}
+
+a {
+    overflow-wrap: anywhere;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.ilustracao {
+    display: block;
+    margin: 0 auto 1rem;
+    max-width: 320px;
+}
+
+header {
+    background-image:
+        linear-gradient(rgba(11, 46, 89, 0.85), rgba(11, 46, 89, 0.85)),
+        url("imagens/fundo.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Botão de tema (claro/noturno) */
+#tema {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    font: inherit;
+    color: #ffffff;
+    background: transparent;
+    border: 2px solid #ffffff;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+
+#tema:hover,
+#tema[aria-pressed="true"] {
+    background: #ffffff;
+    color: #0b2e59;
+}
+
+#tema:focus-visible {
+    outline: 3px solid #f2a900;
+    outline-offset: 2px;
+}
+
+/* Modo noturno */
+body.escuro {
+    background-color: #0f1722;
+    color: #e8eef6;
+}
+
+body.escuro header {
+    background-image:
+        linear-gradient(rgba(5, 18, 36, 0.9), rgba(5, 18, 36, 0.9)),
+        url("imagens/fundo.jpg");
+}
+
+body.escuro footer {
+    background-color: #071426;
+}
+
+body.escuro main a {
+    color: #8fb8ff;
+}
+
+body.escuro main section.card {
+    background: #18222f;
+    border-color: #2b3a4e;
+    border-left-color: #5b8bd6;
+    box-shadow: none;
+}
+
+body.escuro main section.card.alerta {
+    background: #33260f;
+    border-left-color: #f59e0b;
+}
+
+body.escuro main section.card.protecao {
+    background: #10291b;
+    border-left-color: #4ade80;
+}
+
+body.escuro .card h3 {
+    color: #a9c8ff;
+}
+
+body.escuro .cartoes a {
+    background: #18222f;
+    border-color: #5b8bd6;
+    color: #a9c8ff;
+}
+
+body.escuro .cartoes a:hover {
+    background: #223046;
+}
+
+body.escuro .cartoes span {
+    color: #e8eef6;
+}
+
+body.escuro .botao {
+    background: #2a66c9;
+    color: #ffffff;
+}
+
+/* Página inicial: cards e blocos */
+main section.card h2 {
+    margin-top: 0;
+    color: #0b2e59;
+}
+
+main section.card p:last-child {
+    margin-bottom: 0;
+}
+
+main section.card .ilustracao {
+    margin: 1.25rem auto 0;
+    border-radius: 0.5rem;
+}
+
+main section.licoes {
+    margin-bottom: 1.75rem;
+}
+
+main section.licoes h2 {
+    margin-top: 0;
+}
+
+.habitos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+}
+
+.habitos li {
+    background: #ffffff;
+    border: 1px solid #c3dcca;
+    border-radius: 0.75rem;
+    padding: 1rem;
+}
+
+.habitos strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: #1b6e3c;
+}
+
+main section.card.chamada {
+    background: #eaf0f8;
+    border-left-color: #f2a900;
+}
+
+details summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #0b4fa8;
+}
+
+details summary:focus-visible {
+    outline: 3px solid #f2a900;
+    outline-offset: 2px;
+}
+
+details ul {
+    margin-bottom: 0;
+}
+
+/* Modo noturno: página inicial */
+body.escuro main section.card h2 {
+    color: #a9c8ff;
+}
+
+body.escuro .habitos li {
+    background: #18222f;
+    border-color: #2f5a41;
+}
+
+body.escuro .habitos strong {
+    color: #4ade80;
+}
+
+body.escuro main section.card.chamada {
+    background: #1b2a40;
+    border-left-color: #f2a900;
+}
+
+body.escuro details summary {
+    color: #8fb8ff;
+}
