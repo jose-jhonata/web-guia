@@ -21,7 +21,9 @@ Cada lição explica o que é o golpe, como acontece, os sinais de alerta e como
 
 ## Tecnologias
 
-HTML e CSS puros, sem frameworks. Publicado no GitHub Pages.
+HTML, CSS e JavaScript puros, sem frameworks. Publicado no GitHub Pages.
+
+O JavaScript (`script.js`) cuida do **modo noturno**: a pessoa escolhe entre o tema claro e o escuro, e o site lembra a escolha no próprio navegador. Na primeira visita, ele segue o tema do aparelho.
 
 ## Acessibilidade
 
@@ -30,6 +32,7 @@ HTML e CSS puros, sem frameworks. Publicado no GitHub Pages.
 - Texto grande, bom contraste de cores e foco visível para navegação pelo teclado
 - Descrição (`alt`) em todas as imagens
 - Layout que se adapta ao celular
+- Modo noturno, com botão acessível pelo teclado e por leitor de tela
 
 ## Como rodar no seu computador
 
@@ -46,6 +49,7 @@ pix-boleto.html
 vaquinhas-falsas.html
 caiu-no-golpe.html
 style.css
+script.js
 imagens/
 ```
 
@@ -56,3 +60,11 @@ Fotos de bancos de imagens gratuitos, com autoria indicada na seção "Créditos
 ## Avaliação
 
 O site tem um formulário de avaliação (Google Forms), usado para coletar a opinião de quem leu as lições e melhorar o conteúdo.
+
+## Privacidade
+
+O site não usa cookies de rastreamento nem coleta dados automaticamente. O navegador guarda apenas a escolha do tema (claro ou escuro). O formulário de avaliação pede o nome da pessoa, usado somente para este trabalho acadêmico e para melhorar o site.
+
+## Direitos
+
+© 2026 José Jhonata dos Santos. Todos os direitos reservados. As fotos pertencem aos seus autores, indicados na seção de créditos do site.
