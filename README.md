@@ -5,7 +5,7 @@ Site educativo que ensina, em linguagem simples, a reconhecer golpes digitais e 
 Projeto da **Atividade Extensionista II**, do curso de Análise e Desenvolvimento de Sistemas (Uninter), alinhado ao **ODS 16 – Paz, justiça e instituições eficazes**.
 
 - **Autor:** José Jhonata dos Santos
-- **Site publicado:** https://jose-jhonata.github.io/web-guia/
+- **Site publicado:** https://web-guia-drab.vercel.app/
 
 ## Conteúdo
 
